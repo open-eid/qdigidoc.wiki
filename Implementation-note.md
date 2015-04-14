@@ -1,2 +1,2 @@
 - Killswitch LastCheckWarning will be shown only once
-- Signing time input from local computer clock value not verified against OCSP producetat time in case of BDOC format starting 3.11 version
+- Signing time input from local computer clock value not verified against OCSP producetat time in case of BDOC format starting 3.11 version (IB-3889)
