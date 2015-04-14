@@ -1,0 +1,1 @@
+- LastCheckWarning will be shown only once
