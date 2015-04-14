@@ -1,1 +1,1 @@
-- LastCheckWarning will be shown only once
+- Killswitch LastCheckWarning will be shown only once
