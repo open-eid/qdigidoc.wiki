@@ -47,10 +47,10 @@ Locations
 - [HKEY_CURRENT_USER\Software\Estonian ID Card\OrganizationDefaults\Crypto]
 
 ### OSX
-defaults read ee.ria.qdigidocclient
-~/Library/Containers/ee.ria.qdigidocclient/Data/Library/Preferences/ee.ria.qdigidocclient.plist
-~/Library/Preferences/ee.ria.qdigidocclient.plist
+- defaults read ee.ria.qdigidocclient
+- ~/Library/Containers/ee.ria.qdigidocclient/Data/Library/Preferences/ee.ria.qdigidocclient.plist
+- ~/Library/Preferences/ee.ria.qdigidocclient.plist
 
 ### Linux
-~/.config/Estonian\ ID\ Card/qdigidocclient.conf 
-~/.config/Estonian\ ID\ Card.conf 
+- ~/.config/Estonian\ ID\ Card/qdigidocclient.conf 
+- ~/.config/Estonian\ ID\ Card.conf 
