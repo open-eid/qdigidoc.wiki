@@ -4,6 +4,10 @@ Create qdigidocclient.log file in temp folder (WIN %TEMP%, OSX $TMPDIR, Linux $T
 and start application
 
 ## Configuration parameters
+Detailed description of fallback paths and rules
+- http://doc.qt.io/qt-5/qsettings.html#platform-specific-notes
+- http://doc.qt.io/qt-5/qsettings.html#fallback-mechanism
+
 ### General
 - Language - Application language
 - lastPath - File selection dialog path
@@ -40,7 +44,6 @@ and start application
 - Crypto.Intro - Show intro
 
 ### Windows
-Locations
 - [HKEY_CURRENT_USER\Software\Estonian ID Card\qdigidocclient]
 - [HKEY_CURRENT_USER\Software\Estonian ID Card\OrganizationDefaults\Main]
 - [HKEY_CURRENT_USER\Software\Estonian ID Card\OrganizationDefaults\Client]
