@@ -2,3 +2,55 @@
 
 Create qdigidocclient.log file in temp folder (WIN %TEMP%, OSX $TMPDIR, Linux $TEMP)
 and start application
+
+## Configuration parameters
+### General
+- Language - Application language
+- lastPath - File selection dialog path
+- AskSaveAs - Show target file selection dialog
+- DefaultDir - Target file default directory
+- LastCheck - Version check
+- LastCheckWarning - Version check
+
+### Client
+- type - Default signature container format
+- ClientIntro - Show intro
+- TSLOnlineDigest - Enable online TSL digest verification
+- AccessCertUsage2015XX - Access cert usage counter
+- PKCS12Disable - PKCS12 usage option
+- SignMethod - Default signing method ID-card/MID
+- MobileCode - MID settings
+- MobileNumber - MID settings
+- ddocurl - MID settings
+- bdocurl - MID settings
+- ProxyHost - Network settings
+- ProxyPass - Network settings
+- ProxyPort - Network settings
+- ProxyUser - Network settings
+- City - Signature properties
+- Country - Signature properties
+- State - Signature properties
+- Zip - Signature properties
+- Role - Signature properties
+- Resolution - Signature properties
+- Overwrite - Remember last signature properties
+
+### Crypto
+- cdocwithddoc - Use always ddoc container in cdoc documents
+- Crypto.Intro - Show intro
+
+### Windows
+Locations
+- [HKEY_CURRENT_USER\Software\Estonian ID Card\qdigidocclient]
+- [HKEY_CURRENT_USER\Software\Estonian ID Card\OrganizationDefaults\Main]
+- [HKEY_CURRENT_USER\Software\Estonian ID Card\OrganizationDefaults\Client]
+- [HKEY_CURRENT_USER\Software\Estonian ID Card\OrganizationDefaults\Crypto]
+
+### OSX
+defaults read ee.ria.qdigidocclient
+~/Library/Containers/ee.ria.qdigidocclient/Data/Library/Preferences/ee.ria.qdigidocclient.plist
+~/Library/Preferences/ee.ria.qdigidocclient.plist
+
+### Linux
+~/.config/Estonian\ ID\ Card/qdigidocclient.conf 
+~/.config/Estonian\ ID\ Card.conf 
