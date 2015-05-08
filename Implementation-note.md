@@ -1,2 +1,3 @@
 - Killswitch LastCheckWarning will be shown only once (IB-3737)
 - Signing time input from local computer clock value not verified against OCSP producetat time in case of BDOC format starting 3.11 version (IB-3889)
+- When some TSL is expired details about TSL name is logged libdigidocpp log (IB-3762)
