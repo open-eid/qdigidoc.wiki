@@ -4,4 +4,4 @@
 http://qt-project.org/forums/viewthread/1971
 - DigiDoc Client/Crypto won't resolve folder links under windows, instead adds as files
  https://bugreports.qt-project.org/browse/QTBUG-36470
-- Client/Crypto has some limitations with screen readers (MS Narrator, JAWS) when some labels or buttons are not read out correctly, functionality depends from QT - see related QT tickets https://bugreports.qt.io/issues/?jql=project+%3D+QTBUG+AND+resolution+%3D+Unresolved+AND+component+%3D+%22GUI%3A+Accessibility%22+ORDER+BY+priority+DESC and feature page http://doc.qt.io/qt-5/accessible.html . (IB-2939)
+- Client/Crypto has some limitations with screen readers (MS Narrator, JAWS) when some labels or buttons are not read out correctly, functionality depends from QT - see related QT tickets https://bugreports.qt.io/issues/?jql=project+%3D+QTBUG+AND+resolution+%3D+Unresolved+AND+component+%3D+%22GUI%3A+Accessibility%22+ORDER+BY+priority+DESC and feature page http://doc.qt.io/qt-5/accessible.html . (IB-2939, IB-1691)
