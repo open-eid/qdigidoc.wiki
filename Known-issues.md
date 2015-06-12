@@ -1,3 +1,8 @@
+Container related issues are found
+- https://github.com/open-eid/libdigidoc/wiki/Known-issues
+- https://github.com/open-eid/libdigidocpp/wiki/Known-issues
+
+GUI:
 - DigiDoc may show wrong time offset rare occasions under Windows (OSX/Linux not affected). (IB-2759)
   https://bugreports.qt.io/browse/QTBUG-35213
 - Client running minimized windows will not bring newly opened document front Windows (IB-3511)
@@ -8,4 +13,3 @@ http://qt-project.org/forums/viewthread/1971
 - Sending a container to email from DigiDoc, while using Windows and Thunderbird email client, will fail if the file name contains special symbols that are not included in Windows-1252 codepage. (IB-3932; IB-3949)
 - Linux: removing file extension in file create dialog keeps file without extension (IB-3971)
 - Windows: HiDPI windows are to small http://doc.qt.io/qt-5/highdpi.html (IB-3752)
-- Libdigidoc library related issue: validation of documents in DDOC 1.0-1.2 format fails on Ubuntu and OSX due to incompatibility in OpenSSL base library openssl_1.0.1f-1ubuntu2.8. The problem does not occur with older openssl_1.0.1f and Windows platforms. (IB-3997)
