@@ -56,4 +56,10 @@ Detailed description of fallback paths and rules
 
 ### Linux
 - ~/.config/Estonian\ ID\ Card/qdigidocclient.conf 
-- ~/.config/Estonian\ ID\ Card.conf 
+- ~/.config/Estonian\ ID\ Card.conf
+
+## Other paths
+
+### OSX
+TSL cache, crypto certificate history 
+- ~/Library/Containers/ee.ria.qdigidocclient/Data/Library/Application\ Support/RIA/qdigidocclient/
