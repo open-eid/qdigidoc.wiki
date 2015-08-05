@@ -1,1 +1,7 @@
-Welcome to the qdigidoc wiki!
+DigiDoc3 Client is a part of Estonian national ID-card software developed by Sertifitseerimiskeskus on behalf of governmental institution - Estonian Information System’s Authority.
+
+DigiDoc3 Client is a program that can be used to sign digitally with ID-card and Mobile-ID, check the validity of digital signatures and open and save documents inside the signature container. Digitally signed containers are files with .bdoc or .ddoc extensions.
+
+Binaries available at:
+* [Windows / Ubuntu](http://installer.id.ee)
+* [OSX](http://appstore.com/mac/DigiDoc3 Client)
