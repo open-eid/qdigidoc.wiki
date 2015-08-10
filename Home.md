@@ -5,4 +5,4 @@ DigiDoc3 Client is a program that can be used to sign digitally with ID-card and
 
 Binaries available at:
 * [Windows / Ubuntu](http://installer.id.ee)
-* [OSX](http://appstore.com/mac/DigiDoc3 Client)
+* [OSX](http://appstore.com/mac/ria/digidoc3client)
