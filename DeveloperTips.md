@@ -39,6 +39,9 @@ Detailed description of fallback paths and rules
 - Resolution - Signature properties
 - Overwrite - Remember last signature properties
 
+See also libdigidocpp configuration
+http://open-eid.github.io/libdigidocpp/manual.html#parameters
+
 ### Crypto
 - cdocwithddoc - Use always ddoc container in cdoc documents
 - Crypto.Intro - Show intro
