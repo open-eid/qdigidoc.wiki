@@ -66,3 +66,12 @@ http://open-eid.github.io/libdigidocpp/manual.html#parameters
 ### OSX
 TSL cache, crypto certificate history 
 - ~/Library/Containers/ee.ria.qdigidocclient/Data/Library/Application\ Support/RIA/qdigidocclient/
+
+## Custom background
+Searches files
+- qdigidocclient.png (650x552)
+- qdigidoccrypto.png (650x540)
+Paths
+- Linux /usr/share/qdigidoc/...
+- Windows next to qdigidocclient.exe location
+- OSX in application bundle qdigidocclient.app/Contents/MacOS/
