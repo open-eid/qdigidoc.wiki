@@ -14,3 +14,4 @@ http://qt-project.org/forums/viewthread/1971
 - OSX: Outlook 2014, "Send container to email" functionality in DigiDoc3 Client does not work from any other folder than the Documents folder (IB-3622)
 - Windows: Sending a container to email from DigiDoc, while using Thunderbird email client, will fail if the file name contains special symbols that are not included in Windows-1252 codepage. (IB-3932; IB-3949)
 - Windows: HiDPI windows are to small http://doc.qt.io/qt-5/highdpi.html (IB-3752)
+- Windows 32 bit: Server access certificate is missing after upgrade if Client with some container is left open during installation and same already opened client is used to sign. Workaround is to close Client. IB-4033
