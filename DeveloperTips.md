@@ -71,6 +71,7 @@ TSL cache, crypto certificate history
 Searches files
 - qdigidocclient.png (650x552)
 - qdigidoccrypto.png (650x540)
+
 Paths
 - Linux /usr/share/qdigidoc/...
 - Windows next to qdigidocclient.exe location
