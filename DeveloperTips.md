@@ -58,14 +58,14 @@ http://open-eid.github.io/libdigidocpp/manual.html#parameters
 - ~/Library/Preferences/ee.ria.qdigidocclient.plist
 
 ### Linux
-- ~/.config/Estonian\ ID\ Card/qdigidocclient.conf 
-- ~/.config/Estonian\ ID\ Card.conf
+- ~/.config/Estonian ID Card/qdigidocclient.conf 
+- ~/.config/Estonian ID Card.conf
 
 ## Other paths
 
 ### OSX
 TSL cache, crypto certificate history 
-- ~/Library/Containers/ee.ria.qdigidocclient/Data/Library/Application\ Support/RIA/qdigidocclient/
+- ~/Library/Containers/ee.ria.qdigidocclient/Data/Library/Application Support/RIA/qdigidocclient/
 
 ## Custom background
 Searches files
