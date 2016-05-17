@@ -45,6 +45,7 @@ Detailed description of fallback paths and rules
 - MobileNumber - MID settings
 - ddocurl - MID settings
 - bdocurl - MID settings
+- proxyConfig - 0: Disabled, 1: Auto, 2: Manual
 - ProxyHost - Network settings
 - ProxyPass - Network settings
 - ProxyPort - Network settings
