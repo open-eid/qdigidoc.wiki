@@ -15,17 +15,18 @@ and create file qdigidoc/client/TSL.qrc with content
 `<RCC><qresource prefix="TSL"><file>tl-mp.xml</file><file>EE.xml</file></qresource></RCC>`
 
 
-Comment out lines https://github.com/open-eid/qt-common/blob/master/CMakeLists.txt#L20-L27
+Comment out lines  
+https://github.com/open-eid/qt-common/blob/master/CMakeLists.txt#L20-L27  
 Replace line  
-https://github.com/open-eid/qt-common/blob/master/CMakeLists.txt#L28
+https://github.com/open-eid/qt-common/blob/master/CMakeLists.txt#L28  
 `list( APPEND RC_FILES ${CMAKE_CURRENT_BINARY_DIR}/config.qrc )`  
 with   
 `list( APPEND RC_FILES config.qrc )`
 
 Download latest Config files to qdigidoc/common
-https://id.eesti.ee/config.json
-https://id.eesti.ee/config.rsa
-https://id.eesti.ee/config.pub
+- https://id.eesti.ee/config.json
+- https://id.eesti.ee/config.rsa
+- https://id.eesti.ee/config.pub
 
 
 
