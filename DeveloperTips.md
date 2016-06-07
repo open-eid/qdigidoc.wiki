@@ -16,7 +16,7 @@ and create file qdigidoc/client/TSL.qrc with content
 
 
 Comment out lines  
-https://github.com/open-eid/qt-common/blob/master/CMakeLists.txt#L20-L27  
+https://github.com/open-eid/qt-common/blob/master/CMakeLists.txt#L22-L27  
 Replace line  
 https://github.com/open-eid/qt-common/blob/master/CMakeLists.txt#L28  
 `list( APPEND RC_FILES ${CMAKE_CURRENT_BINARY_DIR}/config.qrc )`  
