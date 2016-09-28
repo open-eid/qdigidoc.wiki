@@ -1,6 +1,4 @@
     version: 3.12.2.{build}
-    pull_requests:
-      do_not_increment_build_number: true
     branches:
       except:
       - coverity_scan
@@ -15,9 +13,9 @@
     install:
     - ps: >-
         git submodule -q update --init --recursive
-
+    
         $apiUrl = 'https://ci.appveyor.com/api'
-        $project = Invoke-RestMethod -Method Get -Uri "$apiUrl/projects/open-eid/libdigidocpp"
+        $project = Invoke-RestMethod -Method Get -Uri "$apiUrl/projects/open-eid/libdigidocpp/branch/master"
         if ( Test-Path "C:\Program Files (x86)\MSBuild\14.0\bin\msbuild.exe" ) {
            $jobId = $project.build.jobs[0].jobId
         } else {
