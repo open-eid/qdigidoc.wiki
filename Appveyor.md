@@ -1,4 +1,4 @@
-    version: 3.12.2.{build}
+    version: 3.12.3.{build}
     branches:
       except:
       - coverity_scan
@@ -37,7 +37,7 @@
           & $sdk x86 "&&" cmake "-GNMake Makefiles" `
             "-DCMAKE_BUILD_TYPE=Release" `
             "-DOPENSSL_ROOT_DIR=C:\OpenSSL-Win32" `
-            "-DQTSDK=$qtsdk" `
+            "-DQt5_DIR=$qtsdk\lib\cmake\Qt5" `
             "-DLIBDIGIDOCPP_LIBRARY=libs\libdigidocpp\x86\digidocpp.lib" `
             "-DLIBDIGIDOCPP_INCLUDE_DIR=libs\libdigidocpp\include" "&&" nmake /nologo msi
         } Else {
@@ -45,7 +45,7 @@
           & $sdk amd64 "&&" cmake "-GNMake Makefiles" `
             "-DCMAKE_BUILD_TYPE=Release" `
             "-DOPENSSL_ROOT_DIR=C:\OpenSSL-Win64" `
-            "-DQTSDK=$($qtsdk)_64" `
+            "-DQt5_DIR=$($qtsdk)_64\lib\cmake\Qt5" `
             "-DLIBDIGIDOCPP_LIBRARY=libs\libdigidocpp\x64\digidocpp.lib" `
             "-DLIBDIGIDOCPP_INCLUDE_DIR=libs\libdigidocpp\include" "&&" nmake /nologo msi
         }
