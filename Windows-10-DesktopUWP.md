@@ -13,12 +13,12 @@
 * Adjust AppxManifest.xml and \Assets icons
 * Package and sign appx
 
-   "C:\Program Files (x86)\Windows Kits\10\bin\x64\makeappx.exe" pack -d DigiDoc -p DigiDoc.appx
-   "C:\Program Files (x86)\Windows Kits\10\bin\x64\signtool.exe" sign -f Provider.pfx -fd SHA256 -v Provider.appx
+    "C:\Program Files (x86)\Windows Kits\10\bin\x64\makeappx.exe" pack -d DigiDoc -p DigiDoc.appx
+    "C:\Program Files (x86)\Windows Kits\10\bin\x64\signtool.exe" sign -f Provider.pfx -fd SHA256 -v Provider.appx
 
 * Upload to Microsoft Developer Dashboard
 
-Links:
-https://developer.microsoft.com/en-us/windows/bridges/desktop
-https://msdn.microsoft.com/en-us/windows/uwp/porting/desktop-to-uwp-root
-https://msdn.microsoft.com/en-us/windows/uwp/porting/desktop-to-uwp-run-desktop-app-converter
+### Links:
+* https://developer.microsoft.com/en-us/windows/bridges/desktop
+* https://msdn.microsoft.com/en-us/windows/uwp/porting/desktop-to-uwp-root
+* https://msdn.microsoft.com/en-us/windows/uwp/porting/desktop-to-uwp-run-desktop-app-converter
