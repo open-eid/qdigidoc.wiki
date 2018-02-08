@@ -3,10 +3,10 @@
 Comment out lines  
 https://github.com/open-eid/qdigidoc/blob/master/client/CMakeLists.txt#L3-L10  
 Replace line  
-https://github.com/open-eid/qdigidoc/blob/master/client/CMakeLists.txt#L23  
-`set( RC_FILES images/images.qrc ${CMAKE_CURRENT_BINARY_DIR}/tr.qrc ${CMAKE_CURRENT_BINARY_DIR}/TSL.qrc )`  
+https://github.com/open-eid/qdigidoc/blob/master/client/CMakeLists.txt#L17
+`qt5_add_resources( SOURCES images/images.qrc ${CMAKE_CURRENT_BINARY_DIR}/tr.qrc ${CMAKE_CURRENT_BINARY_DIR}/TSL.qrc )`  
 with   
-`set( RC_FILES images/images.qrc ${CMAKE_CURRENT_BINARY_DIR}/tr.qrc TSL.qrc )`
+`qt5_add_resources( SOURCES images/images.qrc ${CMAKE_CURRENT_BINARY_DIR}/tr.qrc TSL.qrc )`
 
 Download latest TSL files to qdigidoc/client   
 https://ec.europa.eu/information_society/policy/esignature/trusted-list/tl-mp.xml -> tl-mp.xml   
